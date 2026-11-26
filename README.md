@@ -4,4 +4,4 @@ Hekimim. Yapay zekâ desteğiyle günlük işleri kolaylaştıran küçük uygul
 
 Sağlık ve iş güvenliği, üretkenlik araçları ve Türkçe metinlerle ilgileniyorum. Burada denediğim fikirleri ve geliştirdiğim projeleri paylaşıyorum.
 
-**Bir projem:** [Aynen](https://github.com/drmehmetfarukucum/aynen) — Türkçe metinleri anlamını koruyarak daha doğal hâle getirmeye yardımcı olan bir Claude skill'i.
+
